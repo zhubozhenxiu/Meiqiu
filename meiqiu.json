@@ -1,0 +1,17 @@
+{
+  "name": "煤球桌宠",
+  "version": "1.1",
+  "platform": "Windows 10/11",
+  "requires": ".NET Framework 4.8 or newer 4.x",
+  "portable": true,
+  "download_url": "https://github.com/zhubozhenxiu/Meiqiu/releases/download/v1.1/Meiqiu-1.1-Windows.zip",
+  "archive_bytes": 1212469,
+  "archive_sha256": "9E2A23FC4AC90C33595F74E8244A77FBF474D290A9C1D70C394B02DA1354A160",
+  "executable": "煤球桌宠_1.1_全身版.exe",
+  "executable_sha256": "A31D8457890ABF813E94C0C55B59C3CBD3D534A5F4EE0E7005FBEA463297BE96",
+  "signed": false,
+  "admin_required": false,
+  "auto_start_default": false,
+  "configuration": "Meiqiu11.ini",
+  "privacy": "默认会显示刚按下的键名。录屏、共享屏幕或输入密码前，可开启隐私模式或暂停同步。"
+}
